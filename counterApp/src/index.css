@@ -9,6 +9,7 @@
     top: 300px;
     height: 40px;
     width: 40px;
+    background-color: aqua;
 }
 .a{
     position: relative;
@@ -16,6 +17,7 @@
     top: 194px;
     height: 40px;
     width: 40px;
+    background-color: aqua;
 }
 .j{
     position: relative;
@@ -23,4 +25,5 @@
     height: 45px;
     width: 100px;
     top: 250px;
+    background-color: blueviolet;
 }
